@@ -43,6 +43,3 @@ TaskFlow/
 └── .gitignore
 ```
 
-## Development Phases
-
-This project is being built incrementally across 14 phases, starting from project setup and folder structure through deployment and documentation.
